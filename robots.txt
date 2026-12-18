@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mearl/bridge.html
+
+Sitemap: https://mearlhq.github.io/mearl/sitemap.xml
